@@ -3,7 +3,7 @@ title: "20のリポジトリに通底する設計思想 — フルスタック�
 emoji: "🗂️"
 type: "tech"
 topics: ["github", "oss", "nextjs", "ai", "architecture"]
-published: false
+published: true
 ---
 
 ## GitHubのプロフィールページは「作品集」ではありません

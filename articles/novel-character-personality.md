@@ -3,7 +3,7 @@ title: "キャラクター3層人格モデル — 表層・深層・無意識で
 emoji: "🎭"
 type: "tech"
 topics: ["ai", "llm", "character-design", "typescript", "gemini"]
-published: false
+published: true
 ---
 
 ## 「勇敢な主人公」が突然、臆病になる問題

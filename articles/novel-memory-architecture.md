@@ -3,7 +3,7 @@ title: "階層型記憶3層設計 — LLMの「忘れる」問題を設計で解
 emoji: "🧠"
 type: "tech"
 topics: ["ai", "llm", "gemini", "typescript", "architecture"]
-published: false
+published: true
 ---
 
 ## LLMには「記憶」がありません

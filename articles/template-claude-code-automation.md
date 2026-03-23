@@ -3,7 +3,7 @@ title: "Claude Codeで採用サイトを自動生成する設計 — site.json �
 emoji: "🤖"
 type: "tech"
 topics: ["claude-code", "ai", "nextjs", "seo", "automation"]
-published: false
+published: true
 ---
 
 ## 「いい感じにして」ではAIは動けない

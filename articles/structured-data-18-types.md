@@ -3,7 +3,7 @@ title: "構造化データ18種の設計と実装 — Schema.orgを「エンテ�
 emoji: "🔗"
 type: "tech"
 topics: ["schema-org", "seo", "nextjs", "typescript", "structured-data"]
-published: false
+published: true
 ---
 
 ## 構造化データの誤解を解く

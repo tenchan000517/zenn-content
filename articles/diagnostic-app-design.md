@@ -3,7 +3,7 @@ title: "2つの診断アプリの設計比較 — MBTI 30問と状況判断8タ�
 emoji: "🔍"
 type: "tech"
 topics: ["nextjs", "react", "mbti", "career", "ux"]
-published: false
+published: true
 ---
 
 ## 同じ「診断」でも設計が全く違う

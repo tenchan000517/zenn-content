@@ -3,7 +3,7 @@ title: "業務自動化の設計 — GAS × Next.js × LP構成プロンプト�
 emoji: "⚡"
 type: "tech"
 topics: ["gas", "nextjs", "automation", "lp", "workflow"]
-published: false
+published: true
 ---
 
 ## 9商品 × 5タスク = 手動では回らない

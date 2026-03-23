@@ -3,7 +3,7 @@ title: "5段階パイプライン × 3トラック — 哲学ベースのコン�
 emoji: "⚙️"
 type: "tech"
 topics: ["content-management", "ai", "seo", "llmo", "automation"]
-published: false
+published: true
 ---
 
 ## 「量産」と聞いて何を想像しますか

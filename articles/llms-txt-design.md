@@ -3,7 +3,7 @@ title: "llms.txt の設計 — 350行でAIに「推薦する理由」を伝え�
 emoji: "📝"
 type: "tech"
 topics: ["ai", "llm", "seo", "llmo"]
-published: false
+published: true
 ---
 
 ## ai.txt と llms.txt は別物です

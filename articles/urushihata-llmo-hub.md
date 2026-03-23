@@ -3,7 +3,7 @@ title: "漆畑式LLMO — 新規ドメイン6ヶ月で検索1位を取った4層
 emoji: "🏗️"
 type: "tech"
 topics: ["seo", "llmo", "nextjs", "ai", "structured-data"]
-published: false
+published: true
 ---
 
 ## これは技術記事であり、同時に設計思想の記録です

@@ -3,7 +3,7 @@ title: "ai.txt 2,000行の設計術 — AIに「組織の全体像」を伝え�
 emoji: "📋"
 type: "tech"
 topics: ["ai", "seo", "llmo", "rag"]
-published: false
+published: true
 ---
 
 ## ai.txt とは何か — robots.txt のAI版ではない

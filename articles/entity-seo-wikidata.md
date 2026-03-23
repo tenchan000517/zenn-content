@@ -3,7 +3,7 @@ title: "Entity SEO — Wikidata × @id チェーンでAIの名寄せを制御す
 emoji: "🌐"
 type: "tech"
 topics: ["seo", "wikidata", "schema-org", "llmo", "knowledge-graph"]
-published: false
+published: true
 ---
 
 ## AIの「名寄せ問題」

@@ -3,7 +3,7 @@ title: "ローカルAIだけで会議議事録 — Discord × Whisper × Ollama�
 emoji: "🎙️"
 type: "tech"
 topics: ["discord", "whisper", "ollama", "python", "privacy"]
-published: false
+published: true
 ---
 
 ## クラウドに音声を送りたくない

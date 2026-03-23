@@ -3,7 +3,7 @@ title: "50のフレームワークを物語に統合する — Learning Journey�
 emoji: "📚"
 type: "tech"
 topics: ["ai", "education", "llm", "typescript", "storytelling"]
-published: false
+published: true
 ---
 
 ## 「小説を読んで人生が変わった」を設計で再現する

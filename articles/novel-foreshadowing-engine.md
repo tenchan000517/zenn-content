@@ -3,7 +3,7 @@ title: "伏線エンジンの設計 — 計画的伏線とAI自動生成を両�
 emoji: "🔮"
 type: "tech"
 topics: ["ai", "llm", "storytelling", "typescript", "gemini"]
-published: false
+published: true
 ---
 
 ## AIは伏線を忘れます

@@ -3,7 +3,7 @@ title: "Nanobanana — 13のバッチスクリプトで1,300ページの画像�
 emoji: "🍌"
 type: "tech"
 topics: ["ai", "gemini", "image-generation", "python", "automation"]
-published: false
+published: true
 ---
 
 ## 1枚なら誰でも作れます。100枚のスタイル統一が本当の問題です

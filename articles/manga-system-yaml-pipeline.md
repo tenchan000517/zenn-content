@@ -3,7 +3,7 @@ title: "YAMLを書くだけでマンガが生成される — manga-systemの4�
 emoji: "📖"
 type: "tech"
 topics: ["ai", "gemini", "manga", "python", "automation"]
-published: false
+published: true
 ---
 
 ## 「マンガを自動生成」の本当の難しさ

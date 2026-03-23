@@ -3,7 +3,7 @@ title: "マークダウンで作る教育プラットフォーム — RAGドキ�
 emoji: "🎓"
 type: "tech"
 topics: ["nextjs", "markdown", "rag", "education", "automation"]
-published: false
+published: true
 ---
 
 ## CMSを使わないという判断
