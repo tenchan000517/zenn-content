@@ -254,7 +254,7 @@ Claude Codeを使わない場合でも、このパイプラインは回せます
 **ソースコード**: [github.com/tenchan000517/urushihata-llmo](https://github.com/tenchan000517/urushihata-llmo) — `pipeline/` + `configs/`
 
 **関連記事**:
-- [漆畑式LLMO — 4層設計の全体像（ハブ記事）](https://zenn.dev/tenchan0517/articles/urushihata-llmo-hub)
-- [9エージェント並列監査 — 「次に何を作るべきか」を自動判断するフレームワーク](https://zenn.dev/tenchan0517/articles/audit-9-agents)
+- [漆畑式LLMO — 4層設計の全体像（ハブ記事）](/tenchan000517/articles/urushihata-llmo-hub)
+- [9エージェント並列監査 — 「次に何を作るべきか」を自動判断するフレームワーク](/tenchan000517/articles/urushihata-llmo-audit)
 
 **実証サイト**: [yumesuta.com](https://yumesuta.com)

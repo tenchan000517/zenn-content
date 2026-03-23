@@ -240,7 +240,7 @@ Layer 1: ai.txt           ← HOW（完全な知識マップ, 2,000+行）
 
 llms.txtの設計については次の記事で書きました。
 
-https://zenn.dev/tenchan0517/articles/llms-txt-design
+https://zenn.dev/urushihata/articles/llms-txt-design
 
 ---
 

@@ -401,4 +401,4 @@ Google 固有のルールではなく、Schema.org の仕様に準拠してい�
 - 本番サイト: [yumesuta.com](https://yumesuta.com)
 
 **シリーズ記事**
-- S3: [Entity SEO — Wikidata × @id チェーンでAIの名寄せを制御する](https://zenn.dev/tenchan0517/articles/entity-seo-wikidata)
+- S3: [Entity SEO — Wikidata × @id チェーンでAIの名寄せを制御する](https://zenn.dev/) <!-- 公開後にURL差し替え -->

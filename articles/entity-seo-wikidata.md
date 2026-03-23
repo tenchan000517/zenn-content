@@ -295,4 +295,4 @@ Entity SEO を始めるなら、やることを以下のように整理できま
 - 本番サイト: [yumesuta.com](https://yumesuta.com)
 
 **シリーズ記事**
-- S2: [構造化データ18種の設計と実装 — Schema.orgを「エンティティ認識装置」として使う](https://zenn.dev/tenchan0517/articles/structured-data-18-types)
+- S2: [構造化データ18種の設計と実装 — Schema.orgを「エンティティ認識装置」として使う](https://zenn.dev/) <!-- 公開後にURL差し替え -->

@@ -295,7 +295,7 @@ criticalとhighは即対応。mediumは次のスプリントで対応。lowは�
 **ソースコード**: [github.com/tenchan000517/urushihata-llmo](https://github.com/tenchan000517/urushihata-llmo) — `audit/` + `commands/`
 
 **関連記事**:
-- [漆畑式LLMO — 4層設計の全体像（ハブ記事）](https://zenn.dev/tenchan0517/articles/urushihata-llmo-hub)
-- [5段階パイプライン × 3トラック — 哲学ベースのコンテンツを500ページ/半日で量産する仕組み](https://zenn.dev/tenchan0517/articles/pipeline-3-tracks)
+- [漆畑式LLMO — 4層設計の全体像（ハブ記事）](/tenchan000517/articles/urushihata-llmo-hub)
+- [5段階パイプライン × 3トラック — 哲学ベースのコンテンツを500ページ/半日で量産する仕組み](/tenchan000517/articles/urushihata-llmo-pipeline)
 
 **実証サイト**: [yumesuta.com](https://yumesuta.com)

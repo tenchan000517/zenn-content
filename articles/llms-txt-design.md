@@ -10,7 +10,7 @@ published: false
 
 前回の記事でai.txtの設計を解説しました。2,078行の「完全な知識マップ」です。
 
-https://zenn.dev/tenchan0517/articles/ai-txt-design
+https://zenn.dev/urushihata/articles/ai-txt-design
 
 ここで一つ、よくある誤解を整理しておきます。
 
@@ -233,7 +233,7 @@ Layer 1（ai.txt）でサイトの全容を伝え、Layer 2（llms.txt）で推�
 
 4層設計の全体像については別記事で解説しています。
 
-[漆畑式LLMO — 4層設計の全体像](https://zenn.dev/tenchan0517/articles/urushihata-llmo-hub)
+<!-- ハブ記事リンク: 漆畑式LLMO — 4層設計の全体像 -->
 
 ---
 
